@@ -4,4 +4,3 @@ plotly
 streamlit
 pytest
 scipy
-jupyter

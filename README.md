@@ -6,7 +6,7 @@
 
 **線上展示：** https://secom-spc-dashboard.streamlit.app/
 
-![I 管制圖與 MR 管制圖](docs/i_chart.png)
+![I 管制圖與 MR 管制圖](docs/I_chart.png)
 
 ## 資料
 
